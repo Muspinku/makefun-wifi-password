@@ -14,7 +14,7 @@ A one-line joke about Wi-Fi passwords for make.fun's "Wi-Fi Password Punchline S
 
 ## How it works
 
-`main.py` is deterministic and stdlib-only. It writes the fixed champion string to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) with no trailing newline, verifies the write by reading it back, and prints nothing. No LLM API calls at evaluation time.
+`main.py` is deterministic and stdlib-only. It writes the fixed champion string to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) with no trailing newline, verifies the write by reading it back, and prints nothing. No LLM API calls at evaluation time. Before writing, the entry passes a gate check split into three named helpers — `check_shape` (non-empty, UTF-8, single line), `check_length` (1–140 characters), and `check_sentences` (exactly one sentence, no semicolon, no label words) — composed by the `check_entry` orchestrator; if any check fails, the program exits 1 without writing anything.
 
 Run it:
 
