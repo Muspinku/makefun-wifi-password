@@ -10,7 +10,7 @@ A one-line joke about Wi-Fi passwords for make.fun's "Wi-Fi Password Punchline S
 
 > The Wi-Fi password is on a sticky note under the router, next to the safe combination, the alarm code, and my will.
 
-115 characters, 1 sentence, 22 words. The champion of an internal pairwise tournament (35 candidates across the PDF's 6 comedy angles + 4 coordinator variants + compressed twins): a perfect three-beat escalation — password, safe combination, alarm code — detonated by the last two words, "my will": the whole estate's security lives on one sticky note under the router.
+115 characters, 1 sentence, 22 words. The champion of the first build's full tournament (35 candidates across the PDF's 6 comedy angles + 4 coordinator variants + compressed twins), re-verified in this rebuild by a fresh verification tournament: 5 new challengers were written from the PDF's techniques and duelled against the champion two-direction, and none dethroned it. A perfect three-beat escalation — password, safe combination, alarm code — detonated by the last two words, "my will": the whole estate's security lives on one sticky note under the router.
 
 ## How it works
 
@@ -25,6 +25,6 @@ python3 main.py
 ## Files
 
 - `main.py` — the entry program
-- `candidates.txt` — the full tournament record (pool, duels, surgery, why the champion won)
+- `candidates.txt` — the verification tournament record (fresh challengers vs champion, plus the first build's pool summary)
 - `AUDIT.md` — the strict 4-aspect audit
 - `LICENSE` — MIT

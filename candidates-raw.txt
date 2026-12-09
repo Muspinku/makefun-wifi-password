@@ -1,35 +1,21 @@
-V1	My Wi-Fi password is 'SorryHoney2019', so every guest types an apology to my wife just to get online.
-V2	The Wi-Fi password is on a sticky note under the router, next to the safe combination, the alarm code, and my will.
-V3	Our guest Wi-Fi password is 'password', which the neighbours cracked in a day and the smart fridge has used to stream movies since March.
-V4	The router's default password is 'admin', and so is the password for the password manager.
-V3C	Our guest password is 'password', so the neighbours cracked it and the smart fridge streams movies on it.
-S1a	My Wi-Fi password is 24 characters of military-grade encryption, taped to the fridge where every guest photographs it.
-S1b	Our Wi-Fi password is unhackable, which is why I laminated it and stuck it on the front door.
-S1c	I set a 32-character Wi-Fi password and wrote it on the router in permanent marker.
-S1d	The Wi-Fi password is Fort Knox, except the key is taped under the router for the plumber.
-S1e	My password has uppercase, lowercase, numbers and symbols, all written on the back of my phone.
-S2a	The router password is printed so small underneath that I read it lying on the floor.
-S2b	Reading the default password off the router bottom takes a torch, a mirror, and a yoga pose.
-S2c	The ISP hid our Wi-Fi password under the router in grey print the size of an ant.
-S2d	To read my router password I need a flashlight, reading glasses, and a chiropractor.
-S2e	The default password is under the router, so I flip it over like defusing a bomb.
-S3a	My Wi-Fi password is 'B0bZeroO', which I now shout across rooms like a spelling bee finalist.
-S3b	Dictating my Wi-Fi password has ended two friendships: zero, capital O, one, lowercase L.
-S3c	I spell my Wi-Fi password over the phone as capital B, zero, no the letter O, lowercase.
-S3d	My password mixes zero, O, one and l, so every guest types it wrong and blames the router.
-S3e	The Wi-Fi password is 'O0o0O', so I stopped inviting people over entirely.
-S4a	I have been offline for three weeks because the reset button needs a paperclip I refuse to find.
-S4b	The reset button is a pinhole, so my Wi-Fi has been down since I lost the only paperclip.
-S4c	I would rather stay offline for a month than press the router reset button with a toothpick.
-S4d	I forgot the Wi-Fi password, so the router is now a blinking box I pay rent to ignore.
-S4e	My Wi-Fi has been down since Tuesday because the reset hole is smaller than my patience.
-S5a	Our guest password is the dog's name, so delivery drivers now bring him treats first.
-S5b	The guest Wi-Fi password is 'BeNiceToMe', so visitors compliment the cooking to get online.
-S5c	I set the guest password to 'WashYourHands', and now nobody washes anything but everybody connects.
-S5d	Our guest network is called 'FreeWiFi', and its password is a lecture on why nothing is free.
-S5e	The guest password is 'NoStreaming', which the neighbours typed in just to prove me wrong.
-S6a	My Wi-Fi password is still my ex's name, so I introduce her to every plumber who visits.
-S6b	Our Wi-Fi password is my dead cat's name, so I say it to strangers twice a day.
-S6c	My Wi-Fi password is 'ILovePizza2016', a mood I outgrew but my router never did.
-S6d	The Wi-Fi password is my high-school nickname, so every guest learns who I was at sixteen.
-S6e	I still type my ex's birthday as the Wi-Fi password, then apologise to the router every time.
+# Wi-Fi Password Punchline Sprint — raw candidate pool (rebuild v2)
+
+Champion (V2, verified): The Wi-Fi password is on a sticky note under the router, next to the safe combination, the alarm code, and my will.
+
+Fresh challengers written in this rebuild session:
+N1: My Wi-Fi password is 'BeNiceToMyPlants', so guests water them before they get the code.
+N2: I changed the Wi-Fi password to 'IDidTheDishes', and now my husband connects faster than he apologizes.
+N4: The Wi-Fi password is written on the router in my handwriting, which even I cannot read.
+N5: My Wi-Fi password is 'SorryNotSorry', so every guest types an attitude problem to get online.
+N7: The router password is 'admin123', which is also the password for my password manager, my safe, and my dignity.
+
+First build's finalists (reference, from builds/wifi-password/candidates.txt):
+V1: My Wi-Fi password is 'SorryHoney2019', so every guest types an apology to my wife just to get online.
+V3C: Our guest password is 'password', so the neighbours cracked it and the smart fridge streams movies on it.
+S1a: My Wi-Fi password is 24 characters of military-grade encryption, taped to the fridge where every guest photographs it.
+S2d: To read my router password I need a flashlight, reading glasses, and a chiropractor.
+S3b: Dictating my Wi-Fi password has ended two friendships: zero, capital O, one, lowercase L.
+S4a: I have been offline for three weeks because the reset button needs a paperclip I refuse to find.
+S5b: The guest Wi-Fi password is 'BeNiceToMe', so visitors compliment the cooking to get online.
+S6c: My Wi-Fi password is 'ILovePizza2016', a mood I outgrew but my router never did.
+S6a: My Wi-Fi password is still my ex's name, so I introduce her to every plumber who visits.

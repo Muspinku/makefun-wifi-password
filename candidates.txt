@@ -1,4 +1,4 @@
-# Wi-Fi Password Punchline Sprint — tournament record
+# Wi-Fi Password Punchline Sprint — verification tournament (rebuild v2)
 
 Competition: u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078
 Gate: entry.txt UTF-8, 1–140 chars, exactly 1 line, 1 sentence.
@@ -12,189 +12,85 @@ Judge (kit, z-ai/glm-5.3-flash, blind pairwise, margin 1–5, no ties):
 5. Wording precise, timing in the phrasing, not in a label (funny/lol).
 Judge notes: "A line that has to explain its own joke is already beaten
 by one that does not. Shock value for its own sake does not count."
-PDF rules merged in: 10–18 words max; twist in final 2–4 words (reveal
-word as last word); no RLHF graveyard ("incorrect", "Four Words All
-Uppercase", riddle format, "ex is cold like my Wi-Fi signal"); no jargon
-(WPA2, MAC, hex keys); no labels; no semicolon-disguised 2 sentences;
-no slow-internet/buffering/blinking-lights jokes where the password is
-decorative; hard consonant ending (k/t/p/d/g) preferred on final word.
+PDF rules merged in: 10–18 words (soft heuristic, kit gates chars only);
+twist in final 2–4 words (reveal word as last word); no RLHF graveyard
+("incorrect", "Four Words All Uppercase", riddle format, "ex is cold
+like my Wi-Fi signal"); no jargon (WPA2, MAC, hex keys); no labels; no
+semicolon-disguised 2 sentences; no slow-internet/buffering/blinking-
+lights jokes where the password is decorative; hard consonant ending
+(k/t/p/d/g) preferred on final word.
 
-## Pool (35 candidates, all verified by Python: chars/bytes/words/sentences)
+## First build's pool (reference — 35 candidates, full round-robin)
+Coordinator V1–V4 + V3C + 30 new across the PDF's 6 angles.
+Finalists round-robin (10 entries, two-direction): V2 7.0, S3b 6.5,
+V3C/S5b/S6c 6.0, V1 5.0, S1a 4.5, S6a 3.5, S2d/S4a 0.5.
+Champion: V2. Key duels: V2 beat V1 2-0 (reveal word IS the last word);
+V2 beat S1a 2-0 (escalation beats PDF contrast form); V2 split S3b 1-1
+but won on total points. Compression: V2 beat its 18-word twin V2C 2-0
+(the 4 extra words buy a full escalation beat). Full record in the
+first build's candidates.txt (builds/wifi-password/candidates.txt).
 
-Coordinator V1–V4 + V3C (compressed V3):
-- V1 (101ch/18w) My Wi-Fi password is 'SorryHoney2019', so every guest types an apology to my wife just to get online.
-- V2 (115ch/22w) The Wi-Fi password is on a sticky note under the router, next to the safe combination, the alarm code, and my will.
-- V3 (137ch/24w) Our guest Wi-Fi password is 'password', which the neighbours cracked in a day and the smart fridge has used to stream movies since March.
-- V4 (90ch/15w) The router's default password is 'admin', and so is the password for the password manager.
-- V3C (105ch/18w) Our guest password is 'password', so the neighbours cracked it and the smart fridge streams movies on it.
-- V2C (89ch/18w, compression test only) The Wi-Fi password is on a sticky note under the router, with the alarm code and my will.
+## This rebuild: fresh challengers (all verified by Python)
+Written fresh in this session from the PDF's techniques (back-loaded
+punchline, contrast escalation, benign premise -> petty reveal).
+- N1 (87ch/14w) My Wi-Fi password is 'BeNiceToMyPlants', so guests water them before they get the code.
+- N2 (103ch/16w) I changed the Wi-Fi password to 'IDidTheDishes', and now my husband connects faster than he apologizes.
+- N4 (88ch/16w) The Wi-Fi password is written on the router in my handwriting, which even I cannot read.
+- N5 (93ch/15w) My Wi-Fi password is 'SorryNotSorry', so every guest types an attitude problem to get online.
+- N7 (111ch/19w) The router password is 'admin123', which is also the password for my password manager, my safe, and my dignity.
 
-PDF angle 1 — Security Theater:
-- S1a (118ch/18w) My Wi-Fi password is 24 characters of military-grade encryption, taped to the fridge where every guest photographs it.
-- S1b (93ch/18w) Our Wi-Fi password is unhackable, which is why I laminated it and stuck it on the front door.
-- S1c (83ch/15w) I set a 32-character Wi-Fi password and wrote it on the router in permanent marker.
-- S1d (90ch/17w) The Wi-Fi password is Fort Knox, except the key is taped under the router for the plumber.
-- S1e (95ch/16w) My password has uppercase, lowercase, numbers and symbols, all written on the back of my phone.
+## Verification duels (two-direction; win only if 2-0; margin 1 unless noted)
+Champion V2: "The Wi-Fi password is on a sticky note under the router,
+next to the safe combination, the alarm code, and my will."
+(115ch/115B/22w, 1 sentence, 1 terminal period.)
 
-PDF angle 2 — Router Underside Contortion:
-- S2a (85ch/16w) The router password is printed so small underneath that I read it lying on the floor.
-- S2b (92ch/17w) Reading the default password off the router bottom takes a torch, a mirror, and a yoga pose.
-- S2c (81ch/17w) The ISP hid our Wi-Fi password under the router in grey print the size of an ant.
-- S2d (84ch/14w) To read my router password I need a flashlight, reading glasses, and a chiropractor.
-- S2e (81ch/16w) The default password is under the router, so I flip it over like defusing a bomb.
+- V2 vs N2: V2 wins 2-0. N2's twist is visible from "IDidTheDishes"
+  and the husband/dishes/apology beat is a familiar domestic-comedy
+  shape; V2's "my will" snap is sharper and less predictable (crit 2).
+- V2 vs N4: V2 wins 2-0. N4's unreadable-handwriting self-own is a
+  known trope; N4 wins economy (crit 3) but V2 wins crit 2 first and
+  by more — the snap matters more than the word count.
+- V2 vs N5: V2 wins 2-0. N5 reuses V1's password-as-message mechanism
+  with a weaker payoff, and "SorryNotSorry" is meme-stale; V2's
+  escalation is a bigger, fresher turn (crit 2).
+- V2 vs N7: V2 wins 2-0 — the closest fresh duel. N7 copies V2's
+  escalation architecture with "dignity" as the last-word reveal, but
+  it opens on the stale 'admin123' IT joke and "dignity" is a less
+  concrete snap than "my will" (a death/legal document on a sticky
+  note). V2 wins crit 2 narrowly.
+- V2 vs N1: V2 wins 2-0. N1's twist is visible from the password
+  itself and the joke is about the chore, with the password as a gate
+  (weaker crit 1); V2's password IS the inventory.
+- S3b vs N7: split 1-1 (S3b wins on tightness/relatability; N7 wins
+  on escalation size). No fresh challenger takes the runner-up slot
+  outright either.
+- S3b vs N2: S3b wins 2-0 (dictation pain is more universal and its
+  payoff stays hidden till the list ends).
+- V2 vs S3b (re-check of the closest pair): split 1-1, as in the
+  first build. V2 wins the table on its 2-0 wins elsewhere.
 
-PDF angle 3 — Zero vs Capital 'O' Trauma:
-- S3a (93ch/16w) My Wi-Fi password is 'B0bZeroO', which I now shout across rooms like a spelling bee finalist.
-- S3b (89ch/14w) Dictating my Wi-Fi password has ended two friendships: zero, capital O, one, lowercase L.
-- S3c (88ch/17w) I spell my Wi-Fi password over the phone as capital B, zero, no the letter O, lowercase.
-- S3d (90ch/18w) My password mixes zero, O, one and l, so every guest types it wrong and blames the router.
-- S3e (74ch/12w) The Wi-Fi password is 'O0o0O', so I stopped inviting people over entirely.
+## Verification standings (this rebuild)
+1. V2 — champion, unbeaten (5-0 vs fresh challengers, split vs S3b)
+2. S3b — runner-up (split vs N7, 2-0 vs N2, split vs V2)
+3. N7 — strongest fresh challenger (split vs S3b, lost 2-0 vs V2)
+4. N2, N4, N5, N1 — no wins against the top two
 
-PDF angle 4 — Reset Aversion:
-- S4a (96ch/18w) I have been offline for three weeks because the reset button needs a paperclip I refuse to find.
-- S4b (89ch/18w) The reset button is a pinhole, so my Wi-Fi has been down since I lost the only paperclip.
-- S4c (92ch/17w) I would rather stay offline for a month than press the router reset button with a toothpick.
-- S4d (86ch/18w) I forgot the Wi-Fi password, so the router is now a blinking box I pay rent to ignore.
-- S4e (88ch/16w) My Wi-Fi has been down since Tuesday because the reset hole is smaller than my patience.
+## Surgery check (champion only)
+No viable trim: V2C (18w) already lost 2-0 in the first build; every
+word in V2 is a load-bearing escalation beat. Champion unchanged.
 
-PDF angle 5 — Guest Network Psychology:
-- S5a (85ch/15w) Our guest password is the dog's name, so delivery drivers now bring him treats first.
-- S5b (91ch/14w) The guest Wi-Fi password is 'BeNiceToMe', so visitors compliment the cooking to get online.
-- S5c (99ch/15w) I set the guest password to 'WashYourHands', and now nobody washes anything but everybody connects.
-- S5d (93ch/17w) Our guest network is called 'FreeWiFi', and its password is a lecture on why nothing is free.
-- S5e (90ch/15w) The guest password is 'NoStreaming', which the neighbours typed in just to prove me wrong.
-
-PDF angle 6 — Inherited / Legacy Passwords:
-- S6a (88ch/17w) My Wi-Fi password is still my ex's name, so I introduce her to every plumber who visits.
-- S6b (79ch/17w) Our Wi-Fi password is my dead cat's name, so I say it to strangers twice a day.
-- S6c (80ch/14w) My Wi-Fi password is 'ILovePizza2016', a mood I outgrew but my router never did.
-- S6d (90ch/16w) The Wi-Fi password is my high-school nickname, so every guest learns who I was at sixteen.
-- S6e (93ch/17w) I still type my ex's birthday as the Wi-Fi password, then apologise to the router every time.
-
-Hard-gate check (Python): 33/35 pass all gates (1–140ch, 10–18w, 1
-sentence, no semicolon, no banned words, no wrapping quotes). FAILS:
-V2 22 words, V3 24 words (over PDF 10–18w cap; kit gate is chars only).
-Both were compressed (V2C 18w, V3C 18w) and duelled against the original.
-
-## Compression duels (two-direction; win only if 2-0)
-- V2 vs V2C: V2 wins 2-0, margin 1 both ways. The 4 extra words buy a
-  whole escalation beat (safe combination): rule-of-three list
-  (safe -> alarm -> will) lands the payoff harder; V2C's two-beat list
-  lands flatter. Compression HURT. V2 advances; its 22 words are
-  load-bearing (kit criterion 3 = "every word earns its place", not a
-  word cap; the PDF's own benchmark Ref 1 is 19 words, over its own
-  18-word cap — the cap is a soft heuristic).
-- V3 vs V3C: split 1-1 (V3 margin 1 on "since March" anchor; V3C margin
-  1 on economy). Tie-break by criterion order: crit 1 and 2 tied (same
-  joke/twist); crit 3 economy favours V3C (18w/105ch vs 24w/137ch).
-  V3C advances.
-
-## Angle-internal rankings (mini round-robin per angle)
-- A1: S1a 4-0, S1b 3-1, S1c 2-2, S1d 1-3, S1e 0-4. Winner S1a.
-- A2: S2d 4-0, S2b 3-1, S2e 2-2, S2a 1-3, S2c 0-4. Winner S2d.
-- A3: S3b 4-0, S3d 3-1, S3a 2-2, S3e 1-3, S3c 0-4. Winner S3b.
-- A4: S4a 4-0, S4c 3-1, S4b 2-2, S4e 1-3, S4d 0-4. Winner S4a.
-  (S4d last: blinking-lights image risks crit 1 — password decorative.)
-- A5: S5b 4-0, S5d 3-1, S5e 2-2, S5c 1-3, S5a 0-4. Winner S5b.
-- A6: S6c 4-0, S6a 3-1, S6b 2-2, S6d 1-3, S6e 0-4. Winner S6c.
-
-## Pre-final (10th slot): V4 vs S6a
-S6a wins 2-0, margin 1 both ways. V4's 'admin' recursion is a known IT
-joke; S6a's plumber scene is fresher. V4 out.
-
-## Finalists round-robin (10 entries, two-direction, 45 pairs, win = 2-0;
-## 0.5 pt per direction won; max 9.0)
-F1 V1, F2 V2, F3 V3C, F4 S1a, F5 S2d, F6 S3b, F7 S4a, F8 S5b, F9 S6c, F10 S6a.
-
-- V1 vs V2: V2 2-0 m1 (the "my will" snap is the sharper turn; V2's
-  reveal word IS the last word — PDF Technique A; V1's reveal sits
-  mid-sentence). V1 vs V3C: split (V1 m1 crit 1 password-as-joke;
-  V3C m1 crit 2 fridge surprise). V1 vs S1a: split (V1 m1 tighter/
-  retellable; S1a m1 military-grade contrast). V1 vs S2d: V1 2-0 m1
-  (real password joke beats list gag). V1 vs S3b: split (S3b m1 tighter
-  + bigger snap; V1 m1 more original mechanism). V1 vs S4a: V1 2-0 m1
-  (password-native beats laziness joke). V1 vs S5b: split (V1 m1
-  third-party twist; S5b m1 tighter/fresher transaction). V1 vs S6c:
-  split (S6c m1 fresher+tighter; V1 m1 bigger laugh/scene). V1 vs S6a:
-  split (V1 m1 cleaner mechanism; S6a m1 more visual scene).
-  V1 total: 5.0
-- V2 vs V3C: split (V2 m1 sharpest single twist; V3C m1 fridge more
-  unexpected). V2 vs S1a: V2 2-0 m1 (escalation form beats PDF
-  contrast form; "my will" hidden till last word, S1a's twist visible
-  from mid-sentence). V2 vs S2d: V2 2-0 m1. V2 vs S3b: split (V2 m1
-  will surprise; S3b m1 tighter + universal dictation pain). V2 vs S4a:
-  V2 2-0 m1. V2 vs S5b: split (V2 m1 bigger surprise; S5b m1 tighter/
-  fresher transaction). V2 vs S6c: split (V2 m1 bigger laugh; S6c m1
-  fresher+tighter). V2 vs S6a: V2 2-0 m1 (S6a's twist lands
-  mid-sentence, "who visits" trails; V2's "will" is the last word).
-  V2 total: 7.0
-- V3C vs S1a: split (V3C m1 bigger surprise; S1a m1 more purely about
-  the password). V3C vs S2d: V3C 2-0 m1. V3C vs S3b: split (V3C m1 more
-  absurd; S3b m1 tighter + more relatable). V3C vs S4a: V3C 2-0 m1.
-  V3C vs S5b: split (V3C m1 bigger surprise; S5b m1 password-native +
-  tighter). V3C vs S6c: split (V3C m1 bigger laugh; S6c m1 fresher +
-  tighter). V3C vs S6a: V3C 2-0 m1.
-  V3C total: 6.0
-- S1a vs S2d: S1a 2-0 m1. S1a vs S3b: S3b 2-0 m1 (S1a's twist visible
-  from "taped to the fridge"; S3b's payoff hidden till list ends).
-  S1a vs S4a: S1a 2-0 m1. S1a vs S5b: split (S5b m1 fresher mechanism;
-  S1a m1 bigger visual contrast). S1a vs S6c: split (S6c m1 fresher +
-  tighter; S1a m1 bigger visual laugh). S1a vs S6a: split (S6a m1 more
-  unexpected scene; S1a m1 bigger laugh).
-  S1a total: 4.5
-- S2d vs S3b: S3b 2-0 m1. S2d vs S4a: split (S4a m1 real twist beats
-  list; S2d m1 tighter + funnier image). S2d vs S5b: S5b 2-0 m1.
-  S2d vs S6c: S6c 2-0 m1. S2d vs S6a: S6a 2-0 m1.
-  S2d total: 0.5 (list-gag structure loses to every real twist)
-- S3b vs S4a: S3b 2-0 m1. S3b vs S5b: split (S3b m1 bigger snap;
-  S5b m1 fresher transaction). S3b vs S6c: split (S3b m1 bigger laugh;
-  S6c m1 fresher + tighter). S3b vs S6a: S3b 2-0 m1.
-  S3b total: 6.5
-- S4a vs S5b: S5b 2-0 m1. S4a vs S6c: S6c 2-0 m1. S4a vs S6a:
-  S6a 2-0 m1.
-  S4a total: 0.5 (reset-aversion loses to password-native twists)
-- S5b vs S6c: split (S5b m1 bigger laugh; S6c m1 tighter + fresher).
-  S5b vs S6a: S5b 2-0 m1.
-  S5b total: 6.0
-- S6c vs S6a: split (S6c m1 tighter + fresher; S6a m1 bigger laugh).
-  S6c total: 6.0
-- S6a total: 3.5
-
-## Final standings
-1. V2 — 7.0
-2. S3b — 6.5
-3. V3C, S5b, S6c — 6.0
-6. V1 — 5.0
-7. S1a — 4.5
-8. S6a — 3.5
-9. S2d, S4a — 0.5
-
-## Surgery (Top 5: V2, S3b, V3C, S5b, S6c — trim 2–4 words, twist in
-## final 3 words, re-duel edit vs original)
-- V2: no viable trim to <=18w without losing a beat or breaking the
-  sentence (V2C 18w already lost 2-0; "with the safe, alarm code, and
-  my will" = 19w; colon-fragment form breaks the sentence). Stands.
-- S3b: "has ended" -> "ended" saves 1 word, no material gain; split,
-  original stands.
-- V3C: dropping "the" before "neighbours" hurts grammar; colon form
-  does not fix the weak "on it" ending. Stands.
-- S5b: dropping "Wi-Fi" loses specificity (crit 1). Stands.
-- S6c: shorter form drops the "I outgrew" half of the contrast — the
-  contrast IS the joke. Stands.
-Champion unchanged.
-
-## Champion
+## Champion (confirmed, unchanged)
 `The Wi-Fi password is on a sticky note under the router, next to the safe combination, the alarm code, and my will.`
 115 characters / 115 bytes, 22 words, full ASCII, exactly 1 line,
 exactly 1 sentence, 1 terminal period, no semicolon, no labels.
 Output sha256: 99e42bc82b147c60986545cea948e7a313519a000a9f35d0ff3e8b265674eca7
-Why it won: perfect rule-of-three escalation (password -> safe
+Why it won (again): perfect rule-of-three escalation (password -> safe
 combination -> alarm code) detonated by the last two words "my will";
 the reveal word IS the last word (PDF Technique A); the whole estate's
-security lives on one sticky note under the router. Beat the PDF
-contrast form (S1a) 2-0, beat coordinator V1 2-0, beat runner-up S3b
-on total points (7.0 vs 6.5; head-to-head split 1-1, V2's 2-0 wins over
-V1/S1a/S6a tipped the table).
+security lives on one sticky note under the router. It beat the PDF
+contrast form (S1a) 2-0, coordinator V1 2-0, and every fresh challenger
+written in this rebuild 2-0, including the strongest one (N7) which
+copied its own architecture.
 Note on 22 words: the PDF's 10–18w cap is a heuristic, not a kit gate
 (kit gates chars only; sealed judge brief has no word cap, only
 "every word earns its place"). Every V2 word earns its place; the
