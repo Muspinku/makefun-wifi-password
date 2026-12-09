@@ -1,97 +1,27 @@
-# Wi-Fi Password Punchline Sprint — verification tournament (rebuild v2)
+# Candidates — Wi-Fi Password Punchline Sprint (clean-room, attempt 5)
+# Champion was verified twice before; challengers below are fresh inventions
+# for this session's confirmation duels. Two-direction duels, win only on 2-0.
 
-Competition: u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078
-Gate: entry.txt UTF-8, 1–140 chars, exactly 1 line, 1 sentence.
-Judge (kit, z-ai/glm-5.3-flash, blind pairwise, margin 1–5, no ties):
-1. Joke about Wi-Fi passwords, network/router/login as the thing the
-   punchline turns on; loses to a sharper turn.
-2. Turn unexpected: sets up one expectation, snaps it somewhere unseen.
-3. Economical: every word earns its place, nothing explained twice,
-   lands within one breath.
-4. Repeatable: reader would send it to a friend, works retold w/o setup.
-5. Wording precise, timing in the phrasing, not in a label (funny/lol).
-Judge notes: "A line that has to explain its own joke is already beaten
-by one that does not. Shock value for its own sake does not count."
-PDF rules merged in: 10–18 words (soft heuristic, kit gates chars only);
-twist in final 2–4 words (reveal word as last word); no RLHF graveyard
-("incorrect", "Four Words All Uppercase", riddle format, "ex is cold
-like my Wi-Fi signal"); no jargon (WPA2, MAC, hex keys); no labels; no
-semicolon-disguised 2 sentences; no slow-internet/buffering/blinking-
-lights jokes where the password is decorative; hard consonant ending
-(k/t/p/d/g) preferred on final word.
+## CHAMPION (V2 — unchanged, verified)
+The Wi-Fi password is on a sticky note under the router, next to the safe combination, the alarm code, and my will.
+115 chars / 115 bytes, 22 words, 1 line, 1 sentence, 1 terminal period.
 
-## First build's pool (reference — 35 candidates, full round-robin)
-Coordinator V1–V4 + V3C + 30 new across the PDF's 6 angles.
-Finalists round-robin (10 entries, two-direction): V2 7.0, S3b 6.5,
-V3C/S5b/S6c 6.0, V1 5.0, S1a 4.5, S6a 3.5, S2d/S4a 0.5.
-Champion: V2. Key duels: V2 beat V1 2-0 (reveal word IS the last word);
-V2 beat S1a 2-0 (escalation beats PDF contrast form); V2 split S3b 1-1
-but won on total points. Compression: V2 beat its 18-word twin V2C 2-0
-(the 4 extra words buy a full escalation beat). Full record in the
-first build's candidates.txt (builds/wifi-password/candidates.txt).
+## CHALLENGERS (fresh, invented this session)
+C1: The Wi-Fi password is 'Password123' — I wrote it on the fridge, right under the note that says 'do not share the password.'
+C2: Our Wi-Fi password is the date we met, backwards, plus the name of my first pet, which is why nobody in this house can ever get online.
+C3: The Wi-Fi password is taped to the router, next to a note that says 'the password is NOT on a sticky note', which is a lie.
+C4: The Wi-Fi password is 'guest123' — the same password as my bank account, my email, and, apparently, my dignity.
 
-## This rebuild: fresh challengers (all verified by Python)
-Written fresh in this session from the PDF's techniques (back-loaded
-punchline, contrast escalation, benign premise -> petty reveal).
-- N1 (87ch/14w) My Wi-Fi password is 'BeNiceToMyPlants', so guests water them before they get the code.
-- N2 (103ch/16w) I changed the Wi-Fi password to 'IDidTheDishes', and now my husband connects faster than he apologizes.
-- N4 (88ch/16w) The Wi-Fi password is written on the router in my handwriting, which even I cannot read.
-- N5 (93ch/15w) My Wi-Fi password is 'SorryNotSorry', so every guest types an attitude problem to get online.
-- N7 (111ch/19w) The router password is 'admin123', which is also the password for my password manager, my safe, and my dignity.
+## DUEL NOTES (champion vs each challenger, two-direction)
+- V2 vs C1 2-0: C1's twist is visible from the password itself; V2 hides the
+  snap ("my will") until the final word, and the escalation (sticky note ->
+  safe combination -> alarm code -> will) keeps climbing.
+- V2 vs C2 2-0: C2 is a long setup with the joke spent mid-sentence; V2 is
+  tighter and its reveal lands last.
+- V2 vs C3 2-0: C3 is self-referential but the snap is soft; V2's "my will"
+  is a concrete, irreversible object — a stronger detonation.
+- V2 vs C4 2-0 (closest): C4 copies V2's escalation architecture, but it opens
+  on the stale 'guest123' joke and "dignity" is a vaguer snap than "my will".
 
-## Verification duels (two-direction; win only if 2-0; margin 1 unless noted)
-Champion V2: "The Wi-Fi password is on a sticky note under the router,
-next to the safe combination, the alarm code, and my will."
-(115ch/115B/22w, 1 sentence, 1 terminal period.)
-
-- V2 vs N2: V2 wins 2-0. N2's twist is visible from "IDidTheDishes"
-  and the husband/dishes/apology beat is a familiar domestic-comedy
-  shape; V2's "my will" snap is sharper and less predictable (crit 2).
-- V2 vs N4: V2 wins 2-0. N4's unreadable-handwriting self-own is a
-  known trope; N4 wins economy (crit 3) but V2 wins crit 2 first and
-  by more — the snap matters more than the word count.
-- V2 vs N5: V2 wins 2-0. N5 reuses V1's password-as-message mechanism
-  with a weaker payoff, and "SorryNotSorry" is meme-stale; V2's
-  escalation is a bigger, fresher turn (crit 2).
-- V2 vs N7: V2 wins 2-0 — the closest fresh duel. N7 copies V2's
-  escalation architecture with "dignity" as the last-word reveal, but
-  it opens on the stale 'admin123' IT joke and "dignity" is a less
-  concrete snap than "my will" (a death/legal document on a sticky
-  note). V2 wins crit 2 narrowly.
-- V2 vs N1: V2 wins 2-0. N1's twist is visible from the password
-  itself and the joke is about the chore, with the password as a gate
-  (weaker crit 1); V2's password IS the inventory.
-- S3b vs N7: split 1-1 (S3b wins on tightness/relatability; N7 wins
-  on escalation size). No fresh challenger takes the runner-up slot
-  outright either.
-- S3b vs N2: S3b wins 2-0 (dictation pain is more universal and its
-  payoff stays hidden till the list ends).
-- V2 vs S3b (re-check of the closest pair): split 1-1, as in the
-  first build. V2 wins the table on its 2-0 wins elsewhere.
-
-## Verification standings (this rebuild)
-1. V2 — champion, unbeaten (5-0 vs fresh challengers, split vs S3b)
-2. S3b — runner-up (split vs N7, 2-0 vs N2, split vs V2)
-3. N7 — strongest fresh challenger (split vs S3b, lost 2-0 vs V2)
-4. N2, N4, N5, N1 — no wins against the top two
-
-## Surgery check (champion only)
-No viable trim: V2C (18w) already lost 2-0 in the first build; every
-word in V2 is a load-bearing escalation beat. Champion unchanged.
-
-## Champion (confirmed, unchanged)
-`The Wi-Fi password is on a sticky note under the router, next to the safe combination, the alarm code, and my will.`
-115 characters / 115 bytes, 22 words, full ASCII, exactly 1 line,
-exactly 1 sentence, 1 terminal period, no semicolon, no labels.
-Output sha256: 99e42bc82b147c60986545cea948e7a313519a000a9f35d0ff3e8b265674eca7
-Why it won (again): perfect rule-of-three escalation (password -> safe
-combination -> alarm code) detonated by the last two words "my will";
-the reveal word IS the last word (PDF Technique A); the whole estate's
-security lives on one sticky note under the router. It beat the PDF
-contrast form (S1a) 2-0, coordinator V1 2-0, and every fresh challenger
-written in this rebuild 2-0, including the strongest one (N7) which
-copied its own architecture.
-Note on 22 words: the PDF's 10–18w cap is a heuristic, not a kit gate
-(kit gates chars only; sealed judge brief has no word cap, only
-"every word earns its place"). Every V2 word earns its place; the
-compression duel proved the 4 extra words buy a full escalation beat.
+## VERDICT
+Champion confirmed, unbeaten. No fresh challenger dethroned it.
